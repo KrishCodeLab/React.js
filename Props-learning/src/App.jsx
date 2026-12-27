@@ -6,6 +6,12 @@ function App(){
 
   return<>
     <Student name='Krushna Govardhane' info="Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, iste consequatur. Laborum odit optio cum, quos rerum numquam, unde exercitationem quam eaque asperiores, delectus eius quas adipisci iste aperiam harum." course="CSE-AI" company="Google" role="AI Scientist"/>
+
+    <Student name="Sara Tendulkar" info="Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, iste consequatur. Laborum odit optio cum, quos rerum numquam, unde exercitationem quam eaque asperiores, delectus eius quas adipisci iste aperiam harum." course="AIML" company="Microsoft" role="Big Data Engineer" />
+
+    <Student name="Ash Patil" info="Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, iste consequatur. Laborum odit optio cum, quos rerum numquam, unde exercitationem quam eaque asperiores, delectus eius quas adipisci iste aperiam harum." course="Cyber Security" company="JP Morgan" role="Software Engineer" />
+
+
     
   </>
 }
