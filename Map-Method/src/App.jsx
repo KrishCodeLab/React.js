@@ -29,14 +29,25 @@ function App(){
 
 
   // ternary operator : 
-  let msg=items.length===0 ?<h1>Nothing to display</h1>:<h1>There is lot of elements to display</h1> 
+  // let msg=items.length===0 ?<h1>Nothing to display</h1>:<h1>There is lot of elements to display</h1> 
 
+  // return <>
+  //    <h1>Healthy Food </h1>
+  //    {/* {msg} */}
+  //    {items.length===0 ? <h1>Nothing to display</h1>:<h1>There is lot of elements to display</h1>}
+  //    <ul className="list-group">
+  //      {items.map((item)=>(
+  //       <li key={item} className="list-group-item">{item}</li>
+  //     ))}
+  //   </ul>
+  // </>
+
+  // logical expression :
   return <>
-     <h1>Healthy Food </h1>
-     {/* {msg} */}
-     {items.length===0 ? <h1>Nothing to display</h1>:<h1>There is lot of elements to display</h1>}
-     <ul className="list-group">
-       {items.map((item)=>(
+   <h1>Healthy Food </h1>
+    {items.length===0 && <h1>There is nothing to display</h1> }
+      <ul className="list-group">
+        {items.map((item)=>(
         <li key={item} className="list-group-item">{item}</li>
       ))}
     </ul>
