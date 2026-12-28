@@ -1,8 +1,9 @@
-
+import FunctionalUpdate from "./FunctionalUpdate";
 import DirectUpdate from "./DirectUpdate";
 function App(){
   return<>
- <DirectUpdate/>
+ {/* <DirectUpdate/> */}
+  <FunctionalUpdate/>
  </>
 }
 
