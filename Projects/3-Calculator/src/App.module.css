@@ -1,0 +1,33 @@
+.contentBox{
+  height: 60%;
+  width: 30%;
+  border: 2px solid black;
+}
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%
+}
+
+.btnContainer{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin-top: .5rem;
+  height: 100%;
+  width: 100%;
+  
+}
+.btn{
+  height: 40px;
+  width: 70px;
+  margin: .5rem;
+}
+.inputField{
+ height: 30px;
+ width: 190px;
+ margin-top: .5rem;
+}
